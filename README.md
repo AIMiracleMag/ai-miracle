@@ -3,7 +3,7 @@
 > A curated list of the best AI tools, organized by category — maintained by [AIMiracle MAG](https://aimiracle.ai), your daily source for AI news, tool discoveries & tutorials.
 
 [![Website](https://img.shields.io/badge/website-aimiracle.ai-blue?style=flat-square)](https://aimiracle.ai)
-[![Collections](https://img.shields.io/badge/collections-43-brightgreen?style=flat-square)](https://www.aimiracle.ai/ai-collections/)
+[![Collections](https://img.shields.io/badge/collections-44-brightgreen?style=flat-square)](https://www.aimiracle.ai/ai-collections/)
 
 ---
 
@@ -52,6 +52,7 @@
 - [SpicyChat Alternatives](#spicychat-alternatives)
 - [AI Ad Generators](#ai-ad-generators)
 - [AI Presentation Makers](#ai-presentation-makers)
+- [AI Face Swap Tools](#ai-face-swap-tools)
 
 ---
 
@@ -858,6 +859,23 @@ The right AI presentation maker depends on where the deck ends up. A founder sen
 - [Genspark](https://www.genspark.ai/) - Research-heavy decks with a fact check on every slide
 - [Slidesgo](https://slidesgo.com/ai-presentations) - Free AI decks built on a big Google Slides and PowerPoint template library
 - [Presentations.ai](https://www.presentations.ai/) - Native PowerPoint files with brand sync and tracking on the free plan
+
+---
+
+## AI Face Swap Tools
+
+<img src="https://www.aimiracle.ai/wp-content/uploads/2026/12/best-ai-face-swap-tools.jpg" width="800" alt="AI Face Swap Tools">
+
+The best AI face swap tool depends on what you want to put your face into. A creator recasting a movie scene needs realistic video tracking, a meme maker wants the whole character swapped into a trending clip, and someone who just wants a funny group photo needs a free tool that works today. So the list starts with the video studios, then the character swap tools, then the free photo and GIF options. Prices and free limits were checked on each vendor's own page in December 2026, side by side, along with each tool's consent rule: swap your own face, or one you have permission to use. See the full [Best AI Face Swap Tools 2026: 8 Picks for Photos, Video and GIFs](https://www.aimiracle.ai/ai-collections/best-ai-face-swap-tools/) collection.
+
+- [Higgsfield](https://www.aimiracle.ai/go/higgsfield/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - Realistic photo and video face swaps that keep the light and expressions of the scene
+- [HeyGen](https://www.aimiracle.ai/go/heygen/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - Face swap inside a full avatar and video translation studio
+- [Viggle](https://www.aimiracle.ai/go/viggle/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - Swaps the whole character into a trending clip, up to 5 people
+- [PixVerse](https://www.aimiracle.ai/go/pixverse/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - Replaces a person or object in footage you already shot
+- [Magic Hour](https://magichour.ai/products/face-swap) - Free photo, video and GIF swaps, 5 photos a day with no watermark
+- [Vidnoz](https://www.vidnoz.com/face-swap.html) - A browser face swap with free credits every day
+- [Akool](https://akool.com/apps/face-swap) - A different face for each person in a group shot, in batches of 50
+- [Remaker](https://remaker.ai/face-swap-free/) - Credit packs that never expire instead of a subscription (crypto or Telegram payment only)
 
 ---
 
