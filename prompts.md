@@ -1,6 +1,6 @@
 # AI Image Prompt Pack
 
-**91 copy-paste prompts to turn your selfies into viral AI art.** Twenty-three of the biggest AI photo trends of 2026 - each with the exact prompts, the tools that run them, and pro tips.
+**95 copy-paste prompts to turn your selfies into viral AI art.** Twenty-four of the biggest AI photo trends of 2026 - each with the exact prompts, the tools that run them, and pro tips.
 
 ## How to use this pack
 
@@ -1618,6 +1618,69 @@ Keep the original soundtrack of the reference video unchanged and in sync from t
 
 ---
 
+## 24. Image to Video Prompt
+
+<img src="https://www.aimiracle.ai/wp-content/uploads/2026/12/image-to-video-prompt-featured.jpg" width="800" alt="Image to Video Prompt">
+
+*You made a great AI image, pressed animate, and the label melted or the face turned into someone else. A good image to video prompt fixes most of that with four short parts: the camera, one action, what must stay the same, and the pace. The first prompt is the template, and the other three are the exact prompts we ran in Google Flow with Veo 3.1 Lite, each one tested against a vague prompt on the same image.*
+
+**Works with:** any image to video model, such as [Kling AI](https://www.aimiracle.ai/go/kling/?utm_source=github&utm_medium=readme&utm_campaign=backlinks), [PixVerse](https://www.aimiracle.ai/go/pixverse/?utm_source=github&utm_medium=readme&utm_campaign=backlinks), [Hailuo AI](https://www.aimiracle.ai/go/hailuo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) or [Pollo AI](https://www.aimiracle.ai/go/pollo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
+
+**Animate it with:**
+
+[<img src="https://raw.githubusercontent.com/AIMiracleMag/ai-miracle/main/assets/logos/aff-kling.png" width="18%" alt="Kling AI">](https://www.aimiracle.ai/go/kling/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) [<img src="https://raw.githubusercontent.com/AIMiracleMag/ai-miracle/main/assets/logos/aff-pixverse.png" width="18%" alt="PixVerse">](https://www.aimiracle.ai/go/pixverse/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) [<img src="https://raw.githubusercontent.com/AIMiracleMag/ai-miracle/main/assets/logos/aff-hailuo.png" width="18%" alt="Hailuo AI">](https://www.aimiracle.ai/go/hailuo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) [<img src="https://raw.githubusercontent.com/AIMiracleMag/ai-miracle/main/assets/logos/aff-pollo.png" width="18%" alt="Pollo AI">](https://www.aimiracle.ai/go/pollo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
+
+[Kling AI](https://www.aimiracle.ai/go/kling/?utm_source=github&utm_medium=readme&utm_campaign=backlinks), [PixVerse](https://www.aimiracle.ai/go/pixverse/?utm_source=github&utm_medium=readme&utm_campaign=backlinks), [Hailuo AI](https://www.aimiracle.ai/go/hailuo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks), [Pollo AI](https://www.aimiracle.ai/go/pollo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
+
+### The four part template
+
+Fill the brackets and delete them. Keep the whole prompt under 60 words and do not describe the picture again.
+
+```
+[Camera: static camera, or one slow move such as a push in]. [One action: the main thing that moves]. [What stays the same: the face, the label, the shape]. [Pace and mood: slow, calm, steady].
+```
+
+### Product shot: the label stays sharp
+
+<img src="https://www.aimiracle.ai/wp-content/uploads/2026/12/image-to-video-prompt-mug-before-after-poster-910x1024.jpg" width="46%" alt="Product shot: the label stays sharp example">
+
+```
+The camera slowly pushes in toward the mug. The mug stays still on the table and the word MORNING on it stays sharp and unchanged.
+
+A thin wisp of steam rises from the mug. Soft morning light, calm pace, no other movement.
+```
+
+### Portrait: one small expression
+
+<img src="https://www.aimiracle.ai/wp-content/uploads/2026/12/image-to-video-prompt-portrait-before-after-poster-910x1024.jpg" width="46%" alt="Portrait: one small expression example">
+
+```
+Static camera, no camera movement. She blinks slowly, gives a small soft smile and glances down at her cup.
+
+Her head stays almost still. Her face, curly hair and freckles stay exactly the same. Gentle natural pace, soft afternoon light.
+```
+
+### Hands at work: one simple motion
+
+<img src="https://www.aimiracle.ai/wp-content/uploads/2026/12/image-to-video-prompt-bread-before-after-poster-910x1024.jpg" width="46%" alt="Hands at work: one simple motion example">
+
+```
+Static camera, close-up. The two hands slowly press into the dough once, fold it over, and rest on top. One simple, steady motion.
+
+The dough keeps its round shape. Flour dust drifts slowly in the warm window light.
+```
+
+**Tips**
+
+- Fix the image before the prompt. The image decides how the scene looks and the prompt decides how it moves, so a half hidden face or a blurry label in the still will not survive any motion prompt.
+- Drop the drama words. Spin, dramatic, dynamic and cinematic were in every prompt that failed in our tests: the mug spun and lost its label, the portrait smeared into a double image, and the bread prompt invented a whole baker.
+- Name what must not change. Naming the word MORNING kept every letter on the mug readable for all 8 seconds.
+- Know when to switch tools. If a calm prompt fails twice on a clean image, change the model instead of the words.
+
+[Read the full guide on AIMiracle](https://www.aimiracle.ai/how-to/image-to-video-prompt/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
+
+---
+
 \newpage
 
 ## Tools in This Pack
@@ -1650,19 +1713,19 @@ Every tool linked in this pack, in one place. Tap a logo or a name to open it. S
 
 **[Kling AI](https://www.aimiracle.ai/go/kling/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)**. Image to video and text to video. Upload any portrait you made from this pack and describe the motion. It is our default pick for cinematic movement from a single still.
 
-*Type: Video. Linked in trends 1-11, 13-23.* [Try Kling AI](https://www.aimiracle.ai/go/kling/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
+*Type: Video. Linked in trends 1-11, 13-24.* [Try Kling AI](https://www.aimiracle.ai/go/kling/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
 
 [<img src="https://raw.githubusercontent.com/AIMiracleMag/ai-miracle/main/assets/logos/aff-pollo.png" width="30%" alt="Pollo AI">](https://www.aimiracle.ai/go/pollo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
 
 **[Pollo AI](https://www.aimiracle.ai/go/pollo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)**. A video hub that hosts several models in one account, Wan 3.0 among them, plus ready made effect templates. Good for testing the same start frame on more than one model.
 
-*Type: Video. Linked in trends 1-11, 13-23.* [Try Pollo AI](https://www.aimiracle.ai/go/pollo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
+*Type: Video. Linked in trends 1-11, 13-24.* [Try Pollo AI](https://www.aimiracle.ai/go/pollo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
 
 [<img src="https://raw.githubusercontent.com/AIMiracleMag/ai-miracle/main/assets/logos/aff-hailuo.png" width="30%" alt="Hailuo AI">](https://www.aimiracle.ai/go/hailuo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
 
 **[Hailuo AI](https://www.aimiracle.ai/go/hailuo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)**. Image to video with expressive faces and body motion. Try it when a clip needs acting, not only a slow camera move.
 
-*Type: Video. Linked in trend 21.* [Try Hailuo AI](https://www.aimiracle.ai/go/hailuo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
+*Type: Video. Linked in trends 21, 24.* [Try Hailuo AI](https://www.aimiracle.ai/go/hailuo/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
 
 [<img src="https://raw.githubusercontent.com/AIMiracleMag/ai-miracle/main/assets/logos/aff-deevid.png" width="30%" alt="DeeVid AI">](https://www.aimiracle.ai/go/deevid/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
 
@@ -1680,7 +1743,7 @@ Every tool linked in this pack, in one place. Tap a logo or a name to open it. S
 
 **[PixVerse](https://www.aimiracle.ai/go/pixverse/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)**. A video platform with several models under one credit balance, Seedance 2.5 and Wan 3.0 among them. Its reference form loads a community clip with its audio and lets you swap in your own images, which is how we recast the Raindance pier scene with a dog and a cat.
 
-*Type: Video. Linked in trend 23.* [Try PixVerse](https://www.aimiracle.ai/go/pixverse/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
+*Type: Video. Linked in trends 23-24.* [Try PixVerse](https://www.aimiracle.ai/go/pixverse/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
 
 [<img src="https://raw.githubusercontent.com/AIMiracleMag/ai-miracle/main/assets/logos/aff-heygen.png" width="30%" alt="HeyGen">](https://www.aimiracle.ai/go/heygen/?utm_source=github&utm_medium=readme&utm_campaign=backlinks)
 
