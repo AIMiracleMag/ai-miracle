@@ -148,6 +148,7 @@ Modern NSFW AI roleplay focuses on deep memory, no filter interaction, and priva
 - [OurDream.ai](https://www.aimiracle.ai/go/ourdream/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - AI companion scenarios
 - [CrushOn.AI](https://www.aimiracle.ai/go/crushon/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - Unfiltered AI chat
 - [GoLoveAI](https://www.aimiracle.ai/go/goloveai/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - AI romance platform
+- [EroLove](https://www.aimiracle.ai/go/erolove/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - Roleplay that starts in the middle of a scene, with Rooms of up to four characters
 - [FantasyGF](https://fantasygf.ai) - AI fantasy girlfriend
 - [JOI](https://joi.chat) - Intimate AI companion
 
@@ -766,6 +767,7 @@ The best AI girlfriend app depends on what you want her to do: consistent pictur
 - [Kupid AI](https://www.aimiracle.ai/go/kupid/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - A Reels feed of short companion videos that leads into calls
 - [Kales AI](https://www.aimiracle.ai/go/kales-ai/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - A free plan with daily coins and adult content allowed
 - [aiAllure](https://www.aimiracle.ai/go/aiallure/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - Seventeen coordinated character details and memory for one long relationship
+- [EroLove](https://www.aimiracle.ai/go/erolove/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - Ready-made scenes where she speaks first and Rooms where up to four companions talk to each other
 
 ---
 
