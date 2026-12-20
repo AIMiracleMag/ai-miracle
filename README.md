@@ -570,6 +570,7 @@ Running AI on your own machine changed the maths: no per-token bill, no upload l
 - [Apple Mac Studio M4 Max](https://www.aimiracle.ai/go/mac-studio-m4-max/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - The fastest Apple desktop for AI work
 - [HP OMEN 45L](https://www.aimiracle.ai/go/hp-omen-45l/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - The RTX 5090 PC for AI video generation
 - [NVIDIA DGX Spark](https://www.aimiracle.ai/go/nvidia-dgx-spark/?utm_source=github&utm_medium=readme&utm_campaign=backlinks) - A desktop built only for AI
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
